@@ -1,0 +1,15 @@
+
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+.navbar {
+    padding: 1rem 0;
+}
+
+.hero {
+    background: linear-gradient(135deg, #f0f8ff 0%, #e6f2ff 100%);
+    min-height: 80vh;
+}

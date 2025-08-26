@@ -1,0 +1,13 @@
+/* Homepage-Specific Styles */
+.search-bar input {
+    flex: 1;
+    outline: none;
+}
+
+.search-bar input::placeholder {
+    color: #999;
+}
+
+.badge {
+    cursor: pointer;
+}
